@@ -3,7 +3,7 @@ import ProjectsClient from "@/components/ProjectsClient";
 
 const title = "Projects";
 const description =
-  "Things I've built and things I'm building: Hackyard, Reroll, KindlyTap, Ephpha, WhatColor, Jev Board, Huncho, Rain on Glass, DemoBro, Pluit, and Noxservo.";
+  "Things I've built and things I'm building: Hackyard, AgentPlug, Reroll, KindlyTap, Ephpha, WhatColor, Jev Board, Huncho, Rain on Glass, DemoBro, Pluit, and Noxservo.";
 
 export const metadata: Metadata = {
   title,

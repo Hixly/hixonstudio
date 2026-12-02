@@ -20,6 +20,16 @@ export const projects: Project[] = [
     status: "live",
   },
   {
+    name: "AgentPlug",
+    domain: "getagentplug.com",
+    url: "https://getagentplug.com",
+    logo: "/logos/agentplug.png",
+    description:
+      "A marketplace for AI agents. Browse agents for your next task or list one you've built, then compare test results, scores, and user feedback.",
+    tags: ["AI Agents", "Marketplace", "Gemini"],
+    status: "live",
+  },
+  {
     name: "Reroll",
     domain: "reroll.click",
     url: "https://www.reroll.click",
