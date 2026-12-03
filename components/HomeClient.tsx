@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import SparkleSymbol from "@/components/SparkleSymbol";
 import CreationCanvas from "@/components/CreationCanvas";
 import type { PostMeta } from "@/lib/blog";
 import { timeAgo, type GithubData } from "@/lib/github";
@@ -180,7 +179,6 @@ export default function HomeClient({
       <CreationCanvas />
       {/* Hero */}
       <section className="flex flex-col items-center justify-center min-h-[90vh] px-4 sm:px-6 text-center">
-        <SparkleSymbol size="sm" className="mb-6 sm:mb-8 opacity-40" />
 
         <h1
           ref={heroRef}
