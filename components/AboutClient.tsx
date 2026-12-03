@@ -8,7 +8,7 @@ import { prefersReducedMotion } from "@/lib/useReducedMotion";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const buildingTools = ["Claude Code", "Cursor", "ChatGPT 5.6", "Next.js", "React", "TypeScript", "Tailwind", "Supabase", "GSAP", "Electron", "Python"];
+const buildingTools = ["Claude Code", "Cursor", "ChatGPT 5.6", "Next.js", "React", "TypeScript", "Tailwind", "Supabase", "Postgres", "Stripe", "Vercel", "Railway", "Electron", "Chrome Extensions", "Python", "GSAP"];
 
 export default function AboutClient() {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -80,8 +80,8 @@ export default function AboutClient() {
             lineHeight: 1.7,
           }}
         >
-          I build under Hixon.Studio, a place to test ideas, ship them
-          publicly, and figure things out in the open.
+          Founder of Hackyard. I build AI products from the first idea to
+          paying customers, and I do the whole thing myself.
         </p>
       </div>
 
@@ -91,7 +91,7 @@ export default function AboutClient() {
           className="text-xs tracking-widest uppercase mb-5"
           style={{ color: "rgba(255,255,255,0.22)" }}
         >
-          How I got here
+          What I do
         </p>
         <div
           className="w-8 h-px mb-8"
@@ -102,44 +102,29 @@ export default function AboutClient() {
           style={{ color: "rgba(255,255,255,0.62)", lineHeight: 1.85 }}
         >
           <p>
-            Back in February 2026, I started getting pulled deeper into AI and
-            the tech world in general. It started with curiosity. I already knew
-            the basics. ChatGPT had been around for years, and like most people
-            around me, I leaned on it every day. But I wanted to understand what
-            was actually happening underneath it.
+            I run Hackyard, a platform for small, capped AI hackathons where
+            every build gets looked at and judged. I handle all of it: the
+            product, the code, the community, sponsors, voting, and payouts to
+            the winners.
           </p>
           <p>
-            I don&apos;t come from a traditional software background. For over
-            six years I&apos;ve been a software production manager at Pump Peelz,
-            a company that makes custom, decorative patches and stickers for
-            insulin pumps and CGMs, turning medical devices people have no
-            choice but to wear into something that finally feels like their own.
-            I work with code there every day: building it into our software
-            files, uploading new products to the site, and keeping track of the
-            data behind all of it.
+            Alongside Hackyard I launch my own products. Reroll is a Chrome
+            extension that rerolls YouTube ads instead of blocking them.
+            KindlyTap sells NFC review stands to local businesses, with live
+            payments and orders. AgentPlug is a marketplace for AI agents. Each
+            one went from an idea to a working product in production.
           </p>
           <p>
-            It&apos;s not the standard picture of a tech job, but I&apos;ve come
-            to believe there isn&apos;t one. There are countless paths to being
-            handed a problem inside a codebase or a website and finding your way
-            to a solution. AI has quietly collapsed the old idea that only a
-            small, select group of people are allowed to do these things.
+            Before this I spent over six years managing software production,
+            keeping releases moving, product data clean, and launches on
+            schedule. That habit of actually finishing things carries into
+            everything I build now.
           </p>
           <p>
-            Trying to figure out what OpenClaw was opened a wormhole. OpenClaw
-            pulled me into Claude Code. Claude Code pulled me into agents, then
-            Cursor, then everything after it. The deeper I went, the more I
-            realized this wasn&apos;t a gimmick. It was a real glimpse of where
-            the world could be heading, and a tool that could change my life and
-            a lot of other people&apos;s.
-          </p>
-          <p>
-            A lot of people still don&apos;t know what&apos;s genuinely possible
-            right now, through frontier models or open source. And open source
-            is catching up faster than most expected, which I think is a good
-            thing. It keeps the game fair and honest, instead of a handful of
-            labs deciding who does and doesn&apos;t get to use this kind of
-            intelligence.
+            My experience covers full-stack web apps, Chrome extensions,
+            Electron desktop apps, AI agents and LLM integrations, Stripe
+            payments, email systems, SEO, deploys on Vercel and Railway, and
+            growing a product from zero users to a real community.
           </p>
           <p
             style={{
@@ -149,10 +134,8 @@ export default function AboutClient() {
               fontSize: "1.15em",
             }}
           >
-            Somewhere in that rabbit hole, my entire perception of what is
-            possible changed. Claude Code made the technical side of building
-            feel less like a locked door, and more like a language I could
-            slowly learn to speak.
+            I like the whole job, not just the code. Picking what to build,
+            making it feel right, and getting it in front of people.
           </p>
         </div>
       </section>
@@ -284,22 +267,18 @@ export default function AboutClient() {
             }}
           >
             <p>
-              Right now, most of what I&apos;m building points toward Hackyard:
-              small, community-driven hackathons where every project actually
-              gets seen. I&apos;m not just trying to launch a product; I&apos;m
-              trying to grow a community around it.
+              Hackyard comes first. I want it to be the place where builders
+              show up every couple of weeks, ship something real in a few days,
+              and get noticed for it.
             </p>
             <p>
-              A big part of that is promoting other builders, the ones who&apos;d
-              otherwise go unnoticed. If AI is going to let more people make real
-              things, then the least I can do is help make sure that work gets in
-              front of people instead of quietly disappearing.
+              Next is growing it into a real business, with more sponsors and
+              more builders every round, while I keep launching smaller products
+              next to it.
             </p>
             <p>
-              I&apos;m figuring it out as I go, learning from my successes and my
-              failures at the same time. That&apos;s what Hixon.Studio is really
-              for: to build, test, learn, fail, improve, and share the whole
-              process out in the open.
+              Some of them will take off and some won&apos;t. Either way I
+              finish it, learn from it, and start the next one.
             </p>
           </div>
           <p

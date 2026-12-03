@@ -3,7 +3,7 @@ import AboutClient from "@/components/AboutClient";
 
 const title = "About";
 const description =
-  "I'm Hix. I build under Hixon.Studio, a place to test ideas, ship them publicly, and figure things out in the open. How I got from curiosity about AI to shipping software.";
+  "I'm Hix, founder of Hackyard. I build and ship AI products end to end: web apps, Chrome extensions, AI agents, payments, and growth.";
 
 export const metadata: Metadata = {
   title,

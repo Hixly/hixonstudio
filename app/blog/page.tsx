@@ -3,7 +3,7 @@ import BlogClient from "@/components/BlogClient";
 
 const title = "Writing";
 const description =
-  "Longer pieces and process notes on what I'm building, what I'm learning, and the rabbit holes I keep falling into.";
+  "Articles by Hix on Hackyard, Reroll, local AI agents, and the products I'm shipping.";
 
 export const metadata: Metadata = {
   title,

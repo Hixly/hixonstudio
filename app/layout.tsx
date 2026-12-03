@@ -18,11 +18,11 @@ export const metadata: Metadata = {
     // Pages set a bare title ("About"); this renders it as "About | Hixon.Studio".
     template: "%s | Hixon.Studio",
   },
-  description: "I build things with AI and ship them in the open.",
+  description: "Founder of Hackyard. I build and ship AI products.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Hixon.Studio",
-    description: "I build things with AI and ship them in the open.",
+    description: "Founder of Hackyard. I build and ship AI products.",
     url: "https://www.hixon.studio",
     siteName: "Hixon.Studio",
     type: "website",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Hixon.Studio",
-    description: "I build things with AI and ship them in the open.",
+    description: "Founder of Hackyard. I build and ship AI products.",
   },
 };
 

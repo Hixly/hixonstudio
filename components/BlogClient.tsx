@@ -62,22 +62,58 @@ type WritingLink = {
 
 const recent: WritingLink[] = [
   {
+    platform: "x",
+    date: "November 23, 2026",
+    title: "20 Years Using YouTube. Never Paid to Skip an Ad. So I Built a Reroll Button.",
+    excerpt:
+      "I spent the last couple of months building a Chrome extension that rerolls YouTube ads instead of blocking them. Here's the whole story, dead ends included.",
+    href: "https://x.com/HixonStudio/status/2125000654536024182",
+    cta: "Read on X",
+  },
+  {
+    platform: "x",
+    date: "October 28, 2026",
+    title: "How a Yard Gets Won Is Changing",
+    excerpt:
+      "Yard #5 taught me a lot about how voting should work on Hackyard. Starting with Yard #6, the builders crown the Champion and the members get an award of their own.",
+    href: "https://x.com/HixonStudio/status/2115588228791333136",
+    cta: "Read on X",
+  },
+  {
     platform: "substack",
     date: "July 17, 2026",
     title:
       "I'm Building Hackyard: Small AI Hackathons Where Every Project Actually Gets Seen",
     excerpt:
-      "I've watched too many hackathons turn into lottery tickets. So I'm building the opposite. It's called Hackyard, and the whole idea fits in one sentence: small, community-driven AI hackathons where every single project gets eyes on it.",
+      "I've watched too many hackathons turn into lottery tickets. So I'm building the opposite: small, community-driven AI hackathons where every single project gets eyes on it.",
     href: "https://hixly.substack.com/p/im-building-hackyard-small-ai-hackathons",
     cta: "Read on Substack",
   },
   {
     platform: "x",
-    date: "June 9, 2026",
-    title: "The Last Four Months Changed How I See AI",
+    date: "June 16, 2026",
+    title: "I Named My Local AI Agent. Now It Runs My Morning Research.",
     excerpt:
-      "Back in February 2026, I started getting pulled deeper into AI and the tech world in general. Somewhere in that rabbit hole, my entire perception of what is possible changed. Anyone can generate code. Not everyone can decide what should exist.",
-    href: "https://x.com/HixonStudio/status/2064463514115190983",
+      "A follow-up on the local AI agent loop I built for myself, and how it now does my research every morning before I'm up.",
+    href: "https://x.com/HixonStudio/status/2066674527468224812",
+    cta: "Read on X",
+  },
+  {
+    platform: "substack",
+    date: "June 13, 2026",
+    title: "Local AI Can Do Real Work Now. I Built One To Prove It To Myself.",
+    excerpt:
+      "The first time it worked, I wasn't impressed by what it built. I was impressed that it ran entirely on my own machine.",
+    href: "https://hixly.substack.com/p/local-ai-can-do-real-work-now-i-built",
+    cta: "Read on Substack",
+  },
+  {
+    platform: "x",
+    date: "April 1, 2026",
+    title: "I Built a Free AI Tool That Writes Your Emails in Seconds",
+    excerpt:
+      "I used to spend 10 minutes staring at a blank email. So I built Ephpha, an AI assistant that drafts the email, writes the subject line, and tells you when to send it.",
+    href: "https://x.com/HixonStudio/status/2039489868691128691",
     cta: "Read on X",
   },
 ];
@@ -93,17 +129,17 @@ type Platform = {
 const platforms: Platform[] = [
   {
     id: "substack",
-    title: "Longer pieces. Process notes. The building, in writing.",
+    title: "Longer write-ups on what I'm building.",
     description:
-      "Deeper writing on what I'm building, what I'm learning, and the rabbit holes I keep falling into. Free. Whenever I have something worth saying.",
+      "The full stories behind Hackyard and my other products. Free, and only when I have something worth saying.",
     href: "https://substack.com/@hunchohix",
     cta: "Subscribe on Substack",
   },
   {
     id: "hackernoon",
-    title: "Technical essays and build write-ups.",
+    title: "Technical write-ups.",
     description:
-      "Deep dives on how I built each project: stacks, decisions, mistakes, and the parts of the process other write-ups skip.",
+      "How each project was built: the stack, the decisions, and the mistakes.",
     href: "https://hackernoon.com/u/hixon",
     cta: "Read on HackerNoon",
   },
@@ -178,8 +214,8 @@ export default function BlogClient() {
             maxWidth: "32rem",
           }}
         >
-          The process, the rabbit holes, the wins, the failures, and what I&apos;m
-          learning while turning ideas into real projects.
+          Articles on Hackyard, Reroll, local AI agents, and the other
+          products I&apos;ve shipped. What worked, what didn&apos;t, and why.
         </p>
       </div>
 
@@ -391,7 +427,7 @@ export default function BlogClient() {
             lineHeight: 1.7,
           }}
         >
-          More coming. The good ones take a minute.
+          More on the way.
         </p>
       </div>
     </div>

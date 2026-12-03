@@ -13,7 +13,7 @@ import { prefersReducedMotion, useReducedMotion } from "@/lib/useReducedMotion";
 gsap.registerPlugin(ScrollTrigger);
 
 const BUILD_COPY =
-  "I got into AI in February 2026 out of pure curiosity. I don't come from a traditional software background. By day I run software production at Pump Peelz.\n\nNow I build my own projects with Claude Code and Cursor, ship them, and see what sticks. Right now most of my time goes into Hackyard.\n\nThis site is where all of it lives, the wins and the stuff that didn't work.";
+  "I run Hackyard, small AI hackathons where every build gets looked at and judged. Alongside it I launch my own products, like Reroll, KindlyTap, and AgentPlug.\n\nI handle the whole thing myself: the product, the code, the design, payments, and getting it in front of people.\n\nEverything I've built is on this site.";
 
 export default function HomeClient({
   recentPosts,
@@ -234,7 +234,7 @@ export default function HomeClient({
             opacity: 0,
           }}
         >
-          I build things with AI and ship them in the open
+          Founder of Hackyard. I build and ship AI products.
         </p>
 
         <div
@@ -308,7 +308,7 @@ export default function HomeClient({
         </div>
       </section>
 
-      {/* Building in Public — live GitHub data */}
+      {/* Live GitHub activity */}
       {github && github.repos.length > 0 && (
         <section
           ref={githubRef}
@@ -320,7 +320,7 @@ export default function HomeClient({
               className="text-xs tracking-widest uppercase"
               style={{ color: "rgba(255,255,255,0.22)" }}
             >
-              Building in public
+              On GitHub
             </p>
             <span
               className="text-xs tracking-widest uppercase flex items-center gap-2"
