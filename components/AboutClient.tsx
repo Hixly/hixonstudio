@@ -103,7 +103,7 @@ export default function AboutClient() {
         >
           <p>
             I run Hackyard, a platform for small, capped AI hackathons where
-            every build gets looked at and judged. I handle all of it: the
+            the builders rank and vote on every build. I handle all of it: the
             product, the code, the community, sponsors, voting, and payouts to
             the winners.
           </p>

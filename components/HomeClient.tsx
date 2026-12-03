@@ -13,7 +13,7 @@ import { prefersReducedMotion, useReducedMotion } from "@/lib/useReducedMotion";
 gsap.registerPlugin(ScrollTrigger);
 
 const BUILD_COPY =
-  "I run Hackyard, small AI hackathons where every build gets looked at and judged. Alongside it I launch my own products, like Reroll, KindlyTap, and AgentPlug.\n\nI handle the whole thing myself: the product, the code, the design, payments, and getting it in front of people.\n\nEverything I've built is on this site.";
+  "I run Hackyard, small AI hackathons where the builders rank and vote on every build. Alongside it I launch my own products, like Reroll, KindlyTap, and AgentPlug.\n\nI handle the whole thing myself: the product, the code, the design, payments, and getting it in front of people.\n\nEverything I've built is on this site.";
 
 export default function HomeClient({
   recentPosts,
