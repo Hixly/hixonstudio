@@ -1,3 +1,4 @@
+// Card design v3 (wordmark + logos). Changing this file refreshes the image URL hash.
 import { renderShareCard, shareCardAlt, shareCardSize } from "@/lib/shareCard";
 
 export const alt = shareCardAlt;
