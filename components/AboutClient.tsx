@@ -3,7 +3,6 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import SparkleSymbol from "@/components/SparkleSymbol";
 import { prefersReducedMotion } from "@/lib/useReducedMotion";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -58,7 +57,6 @@ export default function AboutClient() {
     <div className="max-w-2xl mx-auto px-4 sm:px-8 py-10 sm:py-16">
       {/* Hero */}
       <div ref={heroRef} className="mb-16 sm:mb-28" style={{ opacity: 0 }}>
-        <SparkleSymbol size="sm" className="mb-8 opacity-25" />
         <h1
           className="mb-6"
           style={{
@@ -249,7 +247,6 @@ export default function AboutClient() {
             border: "1px solid rgba(255,255,255,0.07)",
           }}
         >
-          <SparkleSymbol size="sm" className="mb-5 opacity-25" />
           <p
             className="text-xs tracking-widest uppercase mb-5"
             style={{ color: "rgba(255,255,255,0.22)" }}

@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import SparkleSymbol from "@/components/SparkleSymbol";
 import { prefersReducedMotion, useReducedMotion } from "@/lib/useReducedMotion";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -195,9 +194,6 @@ export default function ContactClient() {
         className="mb-12 sm:mb-16 text-center"
         style={{ opacity: 0 }}
       >
-        <div className="inline-block mb-7 opacity-30">
-          <SparkleSymbol size="sm" />
-        </div>
         <h1
           style={{
             fontFamily: "Fraunces, Georgia, serif",
