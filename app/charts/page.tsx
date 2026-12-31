@@ -5,7 +5,7 @@ import { charts, X_HANDLE, X_URL } from "@/lib/charts";
 
 const title = "Charts";
 const description =
-  "Stat charts and graphs on AI, coding, and the builder world. Posted first on X at @HixonStudio.";
+  "Charts on AI, coding, and building. Some are real stats, some are just my opinion. New ones go up on X first at @HixonStudio.";
 
 export const metadata: Metadata = {
   title,
@@ -42,7 +42,7 @@ export default function ChartsPage() {
         </h1>
       </div>
       <p className="mb-16 text-sm" style={{ color: "rgba(255,255,255,0.4)" }}>
-        Stats on AI, coding, and building, made into charts. New ones go up on <XLogo /> first at{" "}
+        Charts on AI, coding, and building. Some are real stats, some are just my opinion. New ones go up on <XLogo /> first at{" "}
         <a
           href={X_URL}
           target="_blank"
