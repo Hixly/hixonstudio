@@ -59,10 +59,9 @@ export default function ChartsPage() {
           <figure
             key={c.slug}
             id={c.slug}
-            className="rounded-xl overflow-hidden"
-            style={{ border: "1px solid rgba(255,255,255,0.1)", background: "rgba(255,255,255,0.02)" }}
+            className="group rounded-xl overflow-hidden border border-white/10 bg-white/[0.02] transition-all duration-300 hover:-translate-y-1 hover:border-violet-400/50 hover:bg-white/[0.04] hover:shadow-[0_12px_40px_-12px_rgba(139,92,246,0.45)]"
           >
-            <a href={c.image} target="_blank" rel="noopener noreferrer" aria-label={`Open full size: ${c.title}`}>
+            <a href={c.image} target="_blank" rel="noopener noreferrer" className="block overflow-hidden" aria-label={`Open full size: ${c.title}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={c.image}
@@ -70,7 +69,7 @@ export default function ChartsPage() {
                 width={c.width}
                 height={c.height}
                 loading="lazy"
-                className="w-full h-auto block"
+                className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.02]"
               />
             </a>
             <figcaption className="flex items-start justify-between gap-4 px-5 py-4">
@@ -87,8 +86,7 @@ export default function ChartsPage() {
                 href={c.xUrl ?? X_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-xs tracking-widest uppercase hover:text-white transition-colors"
-                style={{ color: "rgba(255,255,255,0.5)", flexShrink: 0, whiteSpace: "nowrap" }}
+                className="shrink-0 whitespace-nowrap rounded-full border border-white/15 px-3 py-1.5 text-xs tracking-widest uppercase text-white/60 transition-colors duration-200 hover:border-violet-400 hover:bg-violet-500/15 hover:text-white"
               >
                 {c.xUrl ? "View on X" : "Follow"} &rarr;
               </a>
