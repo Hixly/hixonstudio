@@ -13,6 +13,16 @@ export type Chart = {
 
 export const charts: Chart[] = [
   {
+    slug: "ai-trust-at-work",
+    title: "Only 7 in 100 developers trust AI with big decisions",
+    date: "2026-12-30",
+    image: "/charts/ai-trust-at-work.png",
+    width: 960,
+    height: 1200,
+    source: "Stack Overflow 2026, 14,304 people",
+    xUrl: "https://x.com/HixonStudio/status/2138473782650044657",
+  },
+  {
     slug: "side-projects-ranked",
     title: "Side projects, ranked by if you'll ever finish them",
     date: "2026-12-30",
