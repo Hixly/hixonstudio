@@ -1,3 +1,4 @@
+// Charts from @HixonStudio posts on X. To update: check the X profile for new chart posts.
 // To add a chart: drop the image in public/charts/ and add an entry at the TOP of this list.
 export type Chart = {
   slug: string;
@@ -12,13 +13,14 @@ export type Chart = {
 
 export const charts: Chart[] = [
   {
-    slug: "coding-agents-2026",
-    title: "What developers actually code with",
+    slug: "side-projects-ranked",
+    title: "Side projects, ranked by if you'll ever finish them",
     date: "2026-12-30",
-    image: "/charts/coding-agents-2026.webp",
+    image: "/charts/side-projects-ranked.webp",
     width: 1600,
     height: 2000,
-    source: "Stack Overflow 2026, 12,255 people",
+    source: "Just my opinion",
+    xUrl: "https://x.com/HixonStudio/status/2138451445783691418",
   },
 ];
 
