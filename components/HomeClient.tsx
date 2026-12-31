@@ -306,53 +306,6 @@ export default function HomeClient({
         </div>
       </section>
 
-      {/* New: Ho Ho Whoa */}
-      <section className="max-w-2xl mx-auto px-4 sm:px-8 pb-16 sm:pb-28">
-        <p
-          className="text-xs tracking-widest uppercase mb-4"
-          style={{ color: "rgba(255,255,255,0.22)" }}
-        >
-          New
-        </p>
-        <div
-          className="w-8 h-px mb-8"
-          style={{ background: "rgba(255,255,255,0.18)" }}
-        />
-        <a
-          href="https://ho-ho-whoa-production.up.railway.app"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="group block rounded-xl overflow-hidden transition-colors"
-          style={{ border: "1px solid rgba(255,255,255,0.1)", background: "rgba(255,255,255,0.02)" }}
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/ho-ho-whoa.jpg"
-            alt="Ho Ho Whoa! cover: Santa flying his sleigh with reindeer past the moon"
-            width={1200}
-            height={630}
-            loading="lazy"
-            className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.02]"
-          />
-          <div className="flex items-center justify-between gap-4 px-5 py-4">
-            <div>
-              <p className="text-sm" style={{ color: "rgba(255,255,255,0.85)" }}>
-                Ho Ho Whoa!
-              </p>
-              <p className="text-xs mt-1" style={{ color: "rgba(255,255,255,0.4)" }}>
-                A free Christmas browser game. Launch Santa as far as you can.
-              </p>
-            </div>
-            <span
-              className="text-xs tracking-widest uppercase"
-              style={{ color: "rgba(255,255,255,0.5)", flexShrink: 0, whiteSpace: "nowrap" }}
-            >
-              Play &rarr;
-            </span>
-          </div>
-        </a>
-      </section>
-
       {/* Live GitHub activity */}
       {github && github.repos.length > 0 && (
         <section

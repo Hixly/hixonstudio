@@ -1,0 +1,101 @@
+import type { Metadata } from "next";
+import ChartsLogo from "@/components/ChartsLogo";
+import { charts, X_HANDLE, X_URL } from "@/lib/charts";
+
+const title = "Charts";
+const description =
+  "Stat charts and graphs on AI, coding, and the builder world. Posted first on X at @HixonStudio.";
+
+export const metadata: Metadata = {
+  title,
+  description,
+  alternates: { canonical: "/charts" },
+  openGraph: { title: `${title} | Hixon.Studio`, description, url: "/charts", type: "website" },
+  twitter: { title: `${title} | Hixon.Studio`, description },
+};
+
+function formatDate(d: string) {
+  return new Date(d + "T12:00:00Z").toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+export default function ChartsPage() {
+  return (
+    <div className="max-w-4xl mx-auto px-4 sm:px-8 py-10 sm:py-16">
+      <div className="flex items-center gap-3 mb-2">
+        <ChartsLogo size={30} />
+        <h1
+          style={{
+            fontFamily: "Fraunces, Georgia, serif",
+            fontStyle: "italic",
+            fontSize: "clamp(2rem, 7vw, 3rem)",
+            color: "#fff",
+            lineHeight: 1.1,
+          }}
+        >
+          Charts
+        </h1>
+      </div>
+      <p className="mb-16 text-sm" style={{ color: "rgba(255,255,255,0.4)" }}>
+        Stats on AI, coding, and building, made into charts. New ones go up on X first at{" "}
+        <a
+          href={X_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline underline-offset-4 hover:text-white transition-colors"
+          style={{ color: "rgba(255,255,255,0.75)" }}
+        >
+          @{X_HANDLE}
+        </a>
+        .
+      </p>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {charts.map((c) => (
+          <figure
+            key={c.slug}
+            id={c.slug}
+            className="rounded-xl overflow-hidden"
+            style={{ border: "1px solid rgba(255,255,255,0.1)", background: "rgba(255,255,255,0.02)" }}
+          >
+            <a href={c.image} target="_blank" rel="noopener noreferrer" aria-label={`Open full size: ${c.title}`}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={c.image}
+                alt={`Chart: ${c.title}${c.source ? `. Source: ${c.source}` : ""}`}
+                width={c.width}
+                height={c.height}
+                loading="lazy"
+                className="w-full h-auto block"
+              />
+            </a>
+            <figcaption className="flex items-start justify-between gap-4 px-5 py-4">
+              <div>
+                <p className="text-sm" style={{ color: "rgba(255,255,255,0.85)" }}>
+                  {c.title}
+                </p>
+                <p className="text-xs mt-1" style={{ color: "rgba(255,255,255,0.4)" }}>
+                  {formatDate(c.date)}
+                  {c.source ? ` · ${c.source}` : ""}
+                </p>
+              </div>
+              <a
+                href={c.xUrl ?? X_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs tracking-widest uppercase hover:text-white transition-colors"
+                style={{ color: "rgba(255,255,255,0.5)", flexShrink: 0, whiteSpace: "nowrap" }}
+              >
+                {c.xUrl ? "View on X" : "Follow"} &rarr;
+              </a>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  );
+}

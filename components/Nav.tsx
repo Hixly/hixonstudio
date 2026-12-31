@@ -6,6 +6,7 @@ import SocialIcons from "@/components/SocialIcons";
 
 const links = [
   { href: "/projects", label: "Projects" },
+  { href: "/charts", label: "Charts" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
 ];

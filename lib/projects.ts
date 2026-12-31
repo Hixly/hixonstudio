@@ -4,7 +4,7 @@ export type Project = {
   url: string;
   description: string;
   tags: string[];
-  status: "live" | "in-progress";
+  status: "live" | "in-progress" | "game";
   logo?: string; // custom logo path in /public, overrides favicon
 };
 
@@ -25,8 +25,8 @@ export const projects: Project[] = [
     url: "https://getagentplug.com",
     logo: "/logos/agentplug.png",
     description:
-      "A marketplace for AI agents. Browse agents for your next task or list one you've built, then compare test results, scores, and user feedback.",
-    tags: ["AI Agents", "Marketplace", "Gemini"],
+      "A free checker for AI agents. See how an agent holds up on real tests before you trust it with your work.",
+    tags: ["AI Agents", "Testing", "Gemini"],
     status: "live",
   },
   {
@@ -128,5 +128,15 @@ export const projects: Project[] = [
       "A simple search engine built around saving energy. Dark by design, like the nostalgic Blackle, but made for today.",
     tags: ["React", "Vite", "Tailwind"],
     status: "in-progress",
+  },
+  {
+    name: "Ho Ho Whoa!",
+    domain: "ho ho whoa",
+    url: "https://ho-ho-whoa-production.up.railway.app",
+    logo: "/logos/hohowhoa.png",
+    description:
+      "A free 3D Christmas browser game. Launch Santa's sleigh as far as you can, or pass the phone around in family mode.",
+    tags: ["Three.js", "JavaScript", "Browser Game"],
+    status: "game",
   },
 ];

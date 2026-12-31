@@ -180,18 +180,18 @@ export default function ProjectCard({ project }: { project: Project }) {
           <span
             className="flex items-center gap-1.5 text-xs mt-1 shrink-0"
             style={{
-              color: project.status === "live"
+              color: project.status !== "in-progress"
                 ? "rgba(255,255,255,0.65)"
                 : "rgba(255,255,255,0.28)",
             }}
           >
             <span style={{
               display: "inline-block",
-              animation: project.status === "live" ? "pulse 2s ease-in-out infinite" : "none",
+              animation: project.status !== "in-progress" ? "pulse 2s ease-in-out infinite" : "none",
             }}>
-              {project.status === "live" ? "●" : "○"}
+              {project.status !== "in-progress" ? "●" : "○"}
             </span>
-            {project.status === "live" ? "Live" : "In Progress"}
+            {project.status === "game" ? "Play" : project.status === "live" ? "Live" : "In Progress"}
           </span>
         </div>
 

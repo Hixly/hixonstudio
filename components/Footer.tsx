@@ -84,7 +84,7 @@ export default function Footer() {
                   height: 4,
                   borderRadius: "50%",
                   background:
-                    project.status === "live"
+                    project.status !== "in-progress"
                       ? "rgba(120,255,160,0.7)"
                       : "rgba(255,200,80,0.6)",
                   display: "block",
