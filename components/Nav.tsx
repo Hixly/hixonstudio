@@ -26,7 +26,7 @@ export default function Nav() {
     >
       <Link
         href="/"
-        className="mr-auto transition-opacity hover:opacity-60"
+        className="mr-auto shrink-0 pr-3 transition-opacity hover:opacity-60"
         style={{
           fontFamily: "Monowire, sans-serif",
           fontStyle: "normal",
@@ -42,7 +42,7 @@ export default function Nav() {
         <SocialIcons size={15} />
       </div>
 
-      <div className="flex items-center gap-4 sm:gap-8">
+      <div className="flex items-center gap-3 sm:gap-8">
         {links.map(({ href, label }) => {
           const active =
             pathname === href || pathname.startsWith(href + "/");
@@ -50,7 +50,7 @@ export default function Nav() {
             <Link
               key={href}
               href={href}
-              className="relative text-xs tracking-widest uppercase transition-colors"
+              className="relative text-[10px] sm:text-xs tracking-wider sm:tracking-widest uppercase transition-colors"
               style={{
                 color: active ? "#fff" : "rgba(255,255,255,0.35)",
               }}

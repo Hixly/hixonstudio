@@ -186,7 +186,7 @@ export default function HomeClient({
           style={{
             fontFamily: "Monowire, sans-serif",
             fontStyle: "normal",
-            fontSize: "clamp(1rem, 6.5vw, 5rem)",
+            fontSize: "clamp(1rem, 5.6vw, 5rem)",
             color: "#fff",
             lineHeight: 1.1,
             letterSpacing: "clamp(0.04em, 1vw, 0.18em)",

@@ -227,16 +227,16 @@ export default function ProjectCard({ project }: { project: Project }) {
           </span>
 
           <span
-            className="visit-label text-xs"
+            className="visit-label text-xs [@media(hover:none)]:!opacity-100 [@media(hover:none)]:![transform:none]"
             style={{
               flexShrink: 0,
               whiteSpace: "nowrap",
               fontFamily: "Fraunces, Georgia, serif",
               fontStyle: "italic",
               color: "rgba(255,255,255,0.7)",
-              // Always visible on touch; fades in on hover for desktop
-              opacity: isTouch ? 1 : 0,
-              transform: isTouch ? "translateY(0px)" : "translateY(4px)",
+              // Fades in on hover for desktop; the class above keeps it visible on touch screens
+              opacity: 0,
+              transform: "translateY(4px)",
               transition: "opacity 0.25s ease, transform 0.25s ease",
             }}
           >
