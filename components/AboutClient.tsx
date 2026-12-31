@@ -272,9 +272,10 @@ export default function AboutClient() {
             }}
           >
             <p>
-              Hackyard comes first. I want it to be the place where builders
-              show up every couple of weeks, ship something real in a few days,
-              and get noticed for it.
+              Hackyard comes first, and I&apos;m working to take it to the next
+              level. I&apos;m building a platform that thrives on its own, where
+              people have fun building, learn new things, meet other builders,
+              and leave with a portfolio of real builds they can call their own.
             </p>
             <p>
               Next is growing it into a real business, with more sponsors and
