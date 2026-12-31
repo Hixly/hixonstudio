@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import XLogo from "@/components/XLogo";
 import ChartsLogo from "@/components/ChartsLogo";
+import ChartsCounterLive from "@/components/ChartsCounterLive";
 import { charts, X_HANDLE, X_URL } from "@/lib/charts";
 
 const title = "Charts";
@@ -54,6 +55,8 @@ export default function ChartsPage() {
         </a>
         .
       </p>
+
+      <ChartsCounterLive />
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         {charts.map((c) => (
