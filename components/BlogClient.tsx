@@ -63,6 +63,15 @@ type WritingLink = {
 const recent: WritingLink[] = [
   {
     platform: "x",
+    date: "December 28, 2026",
+    title: "I Rebuilt Hackyard for 2027. Here's What Changed",
+    excerpt:
+      "I spent the holiday break going through Hackyard page by page and rebuilding most of it. The old version next to the new one, why I changed things, and a walk through Hackyard Plus.",
+    href: "https://x.com/HixonStudio/status/2137579135375405187",
+    cta: "Read on X",
+  },
+  {
+    platform: "x",
     date: "November 23, 2026",
     title: "20 Years Using YouTube. Never Paid to Skip an Ad. So I Built a Reroll Button.",
     excerpt:
