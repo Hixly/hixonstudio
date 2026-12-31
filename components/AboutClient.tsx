@@ -109,8 +109,16 @@ export default function AboutClient() {
             Alongside Hackyard I launch my own products. Reroll is a Chrome
             extension that rerolls YouTube ads instead of blocking them.
             KindlyTap sells NFC review stands to local businesses, with live
-            payments and orders. AgentPlug is a marketplace for AI agents. Each
-            one went from an idea to a working product in production.
+            payments and orders. AgentPlug is a free checker for AI agents, so
+            you can see how an agent holds up on real tests before you trust it
+            with your work. Each one went from an idea to a working product in
+            production.
+          </p>
+          <p>
+            I&apos;m also growing my X account, @HixonStudio, every single day.
+            I post what I&apos;m building, make my own stat charts, and reply to
+            other builders. Some days it moves and some days it doesn&apos;t,
+            but I show up either way.
           </p>
           <p>
             Before this I spent over six years managing software production,
@@ -271,7 +279,7 @@ export default function AboutClient() {
             <p>
               Next is growing it into a real business, with more sponsors and
               more builders every round, while I keep launching smaller products
-              next to it.
+              next to it and growing my audience on X one day at a time.
             </p>
             <p>
               Some of them will take off and some won&apos;t. Either way I
