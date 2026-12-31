@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import XLogo from "@/components/XLogo";
 import ChartsLogo from "@/components/ChartsLogo";
 import { charts, X_HANDLE, X_URL } from "@/lib/charts";
 
@@ -41,7 +42,7 @@ export default function ChartsPage() {
         </h1>
       </div>
       <p className="mb-16 text-sm" style={{ color: "rgba(255,255,255,0.4)" }}>
-        Stats on AI, coding, and building, made into charts. New ones go up on X first at{" "}
+        Stats on AI, coding, and building, made into charts. New ones go up on <XLogo /> first at{" "}
         <a
           href={X_URL}
           target="_blank"
@@ -88,7 +89,7 @@ export default function ChartsPage() {
                 rel="noopener noreferrer"
                 className="shrink-0 whitespace-nowrap rounded-full border border-white/15 px-3 py-1.5 text-xs tracking-widest uppercase text-white/60 transition-colors duration-200 hover:border-violet-400 hover:bg-violet-500/15 hover:text-white"
               >
-                {c.xUrl ? "View on X" : "Follow"} &rarr;
+                {c.xUrl ? <>View on <XLogo /></> : "Follow"} &rarr;
               </a>
             </figcaption>
           </figure>

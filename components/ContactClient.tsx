@@ -1,5 +1,6 @@
 "use client";
 
+import XLogo from "@/components/XLogo";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -531,7 +532,7 @@ export default function ContactClient() {
                     width: "5.5rem",
                   }}
                 >
-                  {a.label}
+                  {a.label === "X" ? <XLogo /> : a.label}
                 </span>
                 <span
                   className="truncate"

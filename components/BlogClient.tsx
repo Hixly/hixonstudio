@@ -1,5 +1,6 @@
 "use client";
 
+import XLogo from "@/components/XLogo";
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -310,7 +311,7 @@ export default function BlogClient() {
                     opacity: 0.85,
                   }}
                 >
-                  {post.cta}
+                  {post.cta.endsWith(" on X") ? <>{post.cta.slice(0, -1)}<XLogo /></> : post.cta}
                 </span>
                 <span
                   className="transition-transform group-hover:translate-x-1"
@@ -403,7 +404,7 @@ export default function BlogClient() {
                     color: "rgba(255,255,255,0.95)",
                   }}
                 >
-                  {p.cta}
+                  {p.cta.endsWith(" on X") ? <>{p.cta.slice(0, -1)}<XLogo /></> : p.cta}
                 </span>
                 <span
                   className="transition-transform group-hover:translate-x-1"

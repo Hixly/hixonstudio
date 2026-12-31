@@ -1,5 +1,6 @@
 "use client";
 
+import XLogo from "@/components/XLogo";
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -115,7 +116,7 @@ export default function AboutClient() {
             production.
           </p>
           <p>
-            I&apos;m also growing my X account, @HixonStudio, every single day.
+            I&apos;m also growing my <XLogo /> account, @HixonStudio, every single day.
             I post what I&apos;m building, make my own stat charts, and reply to
             other builders. Some days it moves and some days it doesn&apos;t,
             but I show up either way.
@@ -222,7 +223,7 @@ export default function AboutClient() {
                   className="text-xs tracking-widest uppercase"
                   style={{ color: "rgba(255,255,255,0.32)", width: "5rem" }}
                 >
-                  {link.label}
+                  {link.label === "X" ? <XLogo /> : link.label}
                 </span>
                 <span
                   style={{
@@ -280,7 +281,7 @@ export default function AboutClient() {
             <p>
               Next is growing it into a real business, with more sponsors and
               more builders every round, while I keep launching smaller products
-              next to it and growing my audience on X one day at a time.
+              next to it and growing my audience on <XLogo /> one day at a time.
             </p>
             <p>
               Some of them will take off and some won&apos;t. Either way I
