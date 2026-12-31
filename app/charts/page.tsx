@@ -77,12 +77,12 @@ export default function ChartsPage() {
                 className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.02]"
               />
             </a>
-            <figcaption className="flex items-start justify-between gap-4 px-5 py-4">
+            <figcaption className="flex flex-col items-start gap-3 px-3 py-3 sm:px-4 sm:py-4">
               <div>
-                <p className="text-sm" style={{ color: "rgba(255,255,255,0.85)" }}>
+                <p className="text-xs sm:text-sm leading-snug" style={{ color: "rgba(255,255,255,0.85)" }}>
                   {c.title}
                 </p>
-                <p className="text-xs mt-1" style={{ color: "rgba(255,255,255,0.4)" }}>
+                <p className="text-[11px] sm:text-xs mt-1" style={{ color: "rgba(255,255,255,0.4)" }}>
                   {formatDate(c.date)}
                   {c.source ? ` · ${c.source}` : ""}
                 </p>
@@ -91,7 +91,7 @@ export default function ChartsPage() {
                 href={c.xUrl ?? X_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="shrink-0 whitespace-nowrap rounded-full border border-white/15 px-3 py-1.5 text-xs tracking-widest uppercase text-white/60 transition-colors duration-200 hover:border-violet-400 hover:bg-violet-500/15 hover:text-white"
+                className="shrink-0 whitespace-nowrap rounded-full border border-white/15 px-3 py-1.5 text-[10px] sm:text-xs tracking-widest uppercase text-white/60 transition-colors duration-200 hover:border-violet-400 hover:bg-violet-500/15 hover:text-white"
               >
                 {c.xUrl ? <>View on <XLogo /></> : "Follow"} <Arrow />
               </a>
