@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Arrow from "@/components/Arrow";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import Link from "next/link";
 import { getAllPosts, getPostBySlug } from "@/lib/blog";
@@ -24,7 +25,7 @@ export default async function BlogPostPage({
         className="text-xs tracking-widest uppercase mb-12 inline-block transition-colors hover:text-white"
         style={{ color: "rgba(255,255,255,0.25)" }}
       >
-        ← Writing
+        <Arrow dir="left" /> Writing
       </Link>
 
       <header className="mb-12 mt-6">
@@ -79,7 +80,7 @@ export default async function BlogPostPage({
           className="text-xs tracking-widest uppercase transition-colors hover:text-white"
           style={{ color: "rgba(255,255,255,0.25)" }}
         >
-          ← Back to writing
+          <Arrow dir="left" /> Back to writing
         </Link>
       </div>
     </div>

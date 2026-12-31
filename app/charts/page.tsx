@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Arrow from "@/components/Arrow";
 import XLogo from "@/components/XLogo";
 import ChartsLogo from "@/components/ChartsLogo";
 import ChartsCounterLive from "@/components/ChartsCounterLive";
@@ -92,7 +93,7 @@ export default function ChartsPage() {
                 rel="noopener noreferrer"
                 className="shrink-0 whitespace-nowrap rounded-full border border-white/15 px-3 py-1.5 text-xs tracking-widest uppercase text-white/60 transition-colors duration-200 hover:border-violet-400 hover:bg-violet-500/15 hover:text-white"
               >
-                {c.xUrl ? <>View on <XLogo /></> : "Follow"} &rarr;
+                {c.xUrl ? <>View on <XLogo /></> : "Follow"} <Arrow />
               </a>
             </figcaption>
           </figure>

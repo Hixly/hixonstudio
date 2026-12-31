@@ -1,5 +1,6 @@
 "use client";
 
+import Arrow from "@/components/Arrow";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import gsap from "gsap";
@@ -256,7 +257,7 @@ export default function HomeClient({
             className="text-sm transition-colors hover:text-white"
             style={{ color: "rgba(255,255,255,0.38)" }}
           >
-            Read Blog →
+            Read Blog <Arrow />
           </Link>
         </div>
       </section>
@@ -391,7 +392,7 @@ export default function HomeClient({
                   className="transition-transform group-hover:translate-x-1"
                   style={{ color: "rgba(255,255,255,0.5)" }}
                 >
-                  →
+                  <Arrow />
                 </span>
               </a>
               <a
@@ -401,7 +402,7 @@ export default function HomeClient({
                 className="text-xs tracking-widest uppercase transition-colors hover:text-white"
                 style={{ color: "rgba(255,255,255,0.35)" }}
               >
-                View on GitHub ↗
+                View on GitHub <Arrow dir="up-right" />
               </a>
             </div>
           )}
@@ -475,7 +476,7 @@ export default function HomeClient({
           className="text-xs tracking-widest uppercase transition-colors hover:text-white"
           style={{ color: "rgba(255,255,255,0.28)" }}
         >
-          See all projects →
+          See all projects <Arrow />
         </Link>
       </div>
     </div>

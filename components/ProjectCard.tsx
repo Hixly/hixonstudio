@@ -1,5 +1,6 @@
 "use client";
 
+import Arrow from "@/components/Arrow";
 import { useRef } from "react";
 import type { Project } from "@/lib/projects";
 
@@ -240,7 +241,7 @@ export default function ProjectCard({ project }: { project: Project }) {
               transition: "opacity 0.25s ease, transform 0.25s ease",
             }}
           >
-            Visit ↗
+            Visit <Arrow dir="up-right" />
           </span>
         </div>
       </div>

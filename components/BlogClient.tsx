@@ -1,5 +1,6 @@
 "use client";
 
+import Arrow from "@/components/Arrow";
 import XLogo from "@/components/XLogo";
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
@@ -317,7 +318,7 @@ export default function BlogClient() {
                   className="transition-transform group-hover:translate-x-1"
                   style={{ color: "rgba(255,255,255,0.5)", fontSize: "1rem" }}
                 >
-                  →
+                  <Arrow />
                 </span>
               </div>
             </a>
@@ -410,7 +411,7 @@ export default function BlogClient() {
                   className="transition-transform group-hover:translate-x-1"
                   style={{ color: "rgba(255,255,255,0.45)" }}
                 >
-                  →
+                  <Arrow />
                 </span>
               </div>
             </a>
