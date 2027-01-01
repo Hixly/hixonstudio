@@ -13,6 +13,26 @@ export type Chart = {
 
 export const charts: Chart[] = [
   {
+    slug: "domain-endings-ranked",
+    title: "Domain endings, ranked by how much I trust them",
+    date: "2027-01-01",
+    image: "/charts/domain-endings-ranked.webp",
+    width: 1600,
+    height: 2000,
+    source: "Just my opinion",
+    xUrl: "https://x.com/HixonStudio/status/2139136601758519551",
+  },
+  {
+    slug: "claude-code-most-used-agent",
+    title: "Developers use Claude Code more than any other agent",
+    date: "2027-01-01",
+    image: "/charts/claude-code-most-used-agent.webp",
+    width: 1600,
+    height: 2000,
+    source: "Stack Overflow 2026, 12,255 people",
+    xUrl: "https://x.com/HixonStudio/status/2139130076360810696",
+  },
+  {
     slug: "hackyard-chore-games",
     title: "Hackyard builders turned chores into 16 real games",
     date: "2027-01-01",
