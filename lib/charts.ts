@@ -13,6 +13,36 @@ export type Chart = {
 
 export const charts: Chart[] = [
   {
+    slug: "hackyard-chore-games",
+    title: "Hackyard builders turned chores into 16 real games",
+    date: "2027-01-01",
+    image: "/charts/hackyard-chore-games.png",
+    width: 960,
+    height: 1200,
+    source: "Built in one week on hackyard.tech",
+    xUrl: "https://x.com/HixonStudio/status/2139111571250991241",
+  },
+  {
+    slug: "hn-launches-5x",
+    title: "Hacker News had 5x as many launches in 2026 as in 2022",
+    date: "2027-01-01",
+    image: "/charts/hn-launches-5x.png",
+    width: 960,
+    height: 1200,
+    source: "Hacker News search, counted Jan 1, 2027",
+    xUrl: "https://x.com/HixonStudio/status/2139090595977249197",
+  },
+  {
+    slug: "hackathon-excuses-ranked",
+    title: "Hackathon excuses, ranked by how much I buy them",
+    date: "2027-01-01",
+    image: "/charts/hackathon-excuses-ranked.png",
+    width: 1638,
+    height: 2048,
+    source: "Just my opinion",
+    xUrl: "https://x.com/HixonStudio/status/2139025062334460337",
+  },
+  {
     slug: "hackyard-builders-2026",
     title: "These builders made 129 projects on Hackyard in 2026",
     date: "2027-01-01",
