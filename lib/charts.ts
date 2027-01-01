@@ -13,6 +13,16 @@ export type Chart = {
 
 export const charts: Chart[] = [
   {
+    slug: "sixteen-hackathon-people",
+    title: "Every hackathon has these 16 people",
+    date: "2026-12-31",
+    image: "/charts/sixteen-hackathon-people.webp",
+    width: 1600,
+    height: 2000,
+    source: "Just my opinion",
+    xUrl: "https://x.com/HixonStudio/status/2138787062643847599",
+  },
+  {
     slug: "builder-resolutions-ranked",
     title: "Builder resolutions, ranked by how long they last",
     date: "2026-12-31",
